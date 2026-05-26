@@ -49,7 +49,7 @@ Components successfully renamed.
 JSON loading without errors. 
 Test map functional with its actors in the plugin folders. 
 
--Plugin Installation Instructions
+# Plugin Installation Instructions
 1. Copy the MotionLibraryPlugin folder into the project's /Plugins directory.
 2. Place the JSON files in Saved/Data.
 3. Open the MapTestMovement map.
