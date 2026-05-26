@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\flippy\\documents\\unreal projects\\motionproject\\plugins\\motionlibraryplugin\\source\\motionlibraryplugin\\private\\motionlibraryplugin.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\flippy\\documents\\unreal projects\\motionproject\\intermediate\\build\\win64\\x64\\motionprojecteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\flippy\\documents\\unreal projects\\motionproject\\plugins\\motionlibraryplugin\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\motionlibraryplugin\\definitions.motionlibraryplugin.h",
+            "c:\\users\\flippy\\documents\\unreal projects\\motionproject\\plugins\\motionlibraryplugin\\source\\motionlibraryplugin\\public\\motionlibraryplugin.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

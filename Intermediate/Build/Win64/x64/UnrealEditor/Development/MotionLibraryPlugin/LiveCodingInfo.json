@@ -1,0 +1,18 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.MotionLibraryPlugin.cpp.obj": [
+			"MotionDataService.gen.cpp.obj",
+			"MotionLibraryPlugin.init.gen.cpp.obj",
+			"UCircularMotionComponent.gen.cpp.obj",
+			"ULinearMotionComponent.gen.cpp.obj",
+			"UMotionMovementComponent.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"MotionDataService.cpp.obj",
+			"MotionLibraryPlugin.cpp.obj",
+			"UCircularMotionComponent.cpp.obj",
+			"ULinearMotionComponent.cpp.obj",
+			"UMotionMovementComponent.cpp.obj"
+		]
+	}
+}

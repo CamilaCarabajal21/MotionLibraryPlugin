@@ -1,0 +1,22 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\flippy\\documents\\unreal projects\\motionproject\\plugins\\motionlibraryplugin\\source\\motionlibraryplugin\\private\\ulinearmotioncomponent.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\flippy\\documents\\unreal projects\\motionproject\\intermediate\\build\\win64\\x64\\motionprojecteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\flippy\\documents\\unreal projects\\motionproject\\plugins\\motionlibraryplugin\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\motionlibraryplugin\\definitions.motionlibraryplugin.h",
+            "c:\\users\\flippy\\documents\\unreal projects\\motionproject\\plugins\\motionlibraryplugin\\source\\motionlibraryplugin\\public\\ulinearmotioncomponent.h",
+            "c:\\users\\flippy\\documents\\unreal projects\\motionproject\\plugins\\motionlibraryplugin\\source\\motionlibraryplugin\\public\\umotionmovementcomponent.h",
+            "c:\\users\\flippy\\documents\\unreal projects\\motionproject\\plugins\\motionlibraryplugin\\intermediate\\build\\win64\\unrealeditor\\inc\\motionlibraryplugin\\uht\\umotionmovementcomponent.generated.h",
+            "c:\\users\\flippy\\documents\\unreal projects\\motionproject\\plugins\\motionlibraryplugin\\source\\motionlibraryplugin\\public\\motiondataservice.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\source\\runtime\\jsonutilities\\public\\jsonobjectconverter.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\source\\runtime\\jsonutilities\\public\\jsonobjectwrapper.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\jsonutilities\\uht\\jsonobjectwrapper.generated.h",
+            "c:\\users\\flippy\\documents\\unreal projects\\motionproject\\plugins\\motionlibraryplugin\\intermediate\\build\\win64\\unrealeditor\\inc\\motionlibraryplugin\\uht\\motiondataservice.generated.h",
+            "c:\\users\\flippy\\documents\\unreal projects\\motionproject\\plugins\\motionlibraryplugin\\intermediate\\build\\win64\\unrealeditor\\inc\\motionlibraryplugin\\uht\\ulinearmotioncomponent.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

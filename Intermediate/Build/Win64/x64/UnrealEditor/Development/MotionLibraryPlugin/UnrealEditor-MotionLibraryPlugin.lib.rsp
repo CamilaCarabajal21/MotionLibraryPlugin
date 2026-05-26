@@ -1,0 +1,17 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-MotionLibraryPlugin.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/Flippy/Documents/Unreal Projects/MotionProject/Intermediate/Build/Win64/x64/MotionProjectEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.obj"
+"C:/Users/Flippy/Documents/Unreal Projects/MotionProject/Plugins/MotionLibraryPlugin/Intermediate/Build/Win64/x64/UnrealEditor/Development/MotionLibraryPlugin/Module.MotionLibraryPlugin.cpp.obj"
+"C:/Users/Flippy/Documents/Unreal Projects/MotionProject/Plugins/MotionLibraryPlugin/Intermediate/Build/Win64/x64/UnrealEditor/Development/MotionLibraryPlugin/MotionDataService.cpp.obj"
+"C:/Users/Flippy/Documents/Unreal Projects/MotionProject/Plugins/MotionLibraryPlugin/Intermediate/Build/Win64/x64/UnrealEditor/Development/MotionLibraryPlugin/MotionLibraryPlugin.cpp.obj"
+"C:/Users/Flippy/Documents/Unreal Projects/MotionProject/Plugins/MotionLibraryPlugin/Intermediate/Build/Win64/x64/UnrealEditor/Development/MotionLibraryPlugin/UCircularMotionComponent.cpp.obj"
+"C:/Users/Flippy/Documents/Unreal Projects/MotionProject/Plugins/MotionLibraryPlugin/Intermediate/Build/Win64/x64/UnrealEditor/Development/MotionLibraryPlugin/ULinearMotionComponent.cpp.obj"
+"C:/Users/Flippy/Documents/Unreal Projects/MotionProject/Plugins/MotionLibraryPlugin/Intermediate/Build/Win64/x64/UnrealEditor/Development/MotionLibraryPlugin/UMotionMovementComponent.cpp.obj"
+"C:/Users/Flippy/Documents/Unreal Projects/MotionProject/Plugins/MotionLibraryPlugin/Intermediate/Build/Win64/x64/UnrealEditor/Development/MotionLibraryPlugin/Default.rc2.res"
+/OUT:"C:/Users/Flippy/Documents/Unreal Projects/MotionProject/Plugins/MotionLibraryPlugin/Intermediate/Build/Win64/x64/UnrealEditor/Development/MotionLibraryPlugin/UnrealEditor-MotionLibraryPlugin.lib"
